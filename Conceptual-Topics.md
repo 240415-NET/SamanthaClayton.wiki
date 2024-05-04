@@ -11,6 +11,10 @@ C# is an **object-oriented**, **strongly-typed** programming language.
 
 **Strongly-typed**: If you want something to be a number, you have to explicitly say it's a number.  For example, it will not compile your program if you try to assign a word to an item that a number.
 
+It's "Microsoft's answer to Java."
+
+# 3. What is .NET?
+
 
 1. What is .NET?
 1. .NET SDK
